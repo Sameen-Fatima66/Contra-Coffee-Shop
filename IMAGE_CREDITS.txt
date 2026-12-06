@@ -1,0 +1,22 @@
+IMAGE SOURCES / ATTRIBUTION
+===========================
+The site uses externally hosted Unsplash coffee photographs; URLs are located directly
+in HTML img src attributes (and the menu hero in style.css). Unsplash photo examples:
+https://images.unsplash.com/photo-1442512595331-e89e73853f31
+https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb
+https://images.unsplash.com/photo-1541167760496-1628856ab772
+https://images.unsplash.com/photo-1534778101976-62847782c213
+https://images.unsplash.com/photo-1511920170033-f8396924c348
+https://images.unsplash.com/photo-1570968915860-54d5c301fa9f
+https://images.unsplash.com/photo-1671759545218-831c32bfe92d
+https://images.unsplash.com/photo-1461023058943-07fcbe16d735
+https://images.unsplash.com/photo-1767840272154-4eb32b348cdd
+https://images.unsplash.com/photo-1528352754567-c0dcc2b3fe14
+https://images.unsplash.com/photo-1559056199-641a0ac8b55e
+https://images.unsplash.com/photo-1447933601403-0c6688de566e
+https://images.unsplash.com/photo-1647438118086-bc1819014946
+https://images.unsplash.com/photo-1495474472287-4d71bcdd2085
+
+Unsplash license information: https://unsplash.com/license
+All SVG backup illustrations were created specifically for this ICT project.
+Visual reference: https://contracoffee.pk/ (inspiration only, not copied code or licensed branding assets).
